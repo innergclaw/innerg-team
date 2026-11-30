@@ -1,5 +1,5 @@
 {
- "refreshed": "11/30/2026, 4:53 AM ET",
+ "refreshed": "11/30/2026, 5:59 PM ET",
  "open": [
   {
    "repo": "shopnasgfx",
@@ -38,6 +38,13 @@
   }
  ],
  "merged": [
+  {
+   "repo": "innerg-pulse",
+   "n": 13,
+   "t": "Labor brief data refresh: 30 Nov 2026",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/13",
+   "d": "11/30/2026, 7:30 AM ET"
+  },
   {
    "repo": "shopnasgfx",
    "n": 15,
@@ -100,13 +107,6 @@
    "t": "Interim logo prices through year end: $100 / $200 / $300",
    "u": "https://github.com/innergclaw/shopnasgfx/pull/7",
    "d": "11/27/2026, 6:57 AM ET"
-  },
-  {
-   "repo": "innerg-agent-academy",
-   "n": 1,
-   "t": "Add Back to the hub link and scroll-to-top arrow (shared hub-nav)",
-   "u": "https://github.com/innergclaw/innerg-agent-academy/pull/1",
-   "d": "11/26/2026, 10:51 PM ET"
   }
  ],
  "bots": [
