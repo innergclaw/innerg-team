@@ -1,6 +1,20 @@
 {
- "refreshed": "12/01/2026, 6:33 AM ET",
+ "refreshed": "12/02/2026, 4:22 AM ET",
  "open": [
+  {
+   "repo": "nasirr-mayo-brand",
+   "n": 31,
+   "t": "Trim Market Pulse sync schedule to two after-close weekday crons",
+   "u": "https://github.com/innergclaw/nasirr-mayo-brand/pull/31",
+   "d": "12/01/2026, 8:25 AM ET"
+  },
+  {
+   "repo": "innerg-watchlist",
+   "n": 13,
+   "t": "Trim market snapshot schedule to two after-close weekday crons",
+   "u": "https://github.com/innergclaw/innerg-watchlist/pull/13",
+   "d": "12/01/2026, 8:25 AM ET"
+  },
   {
    "repo": "shopnasgfx",
    "n": 6,
@@ -38,6 +52,13 @@
   }
  ],
  "merged": [
+  {
+   "repo": "innerg-pulse",
+   "n": 14,
+   "t": "Publish Build With Grok Bot Lessons 01 through 03",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/14",
+   "d": "12/01/2026, 10:31 AM ET"
+  },
   {
    "repo": "innerg-pulse",
    "n": 13,
@@ -100,13 +121,6 @@
    "t": "Take SI brand workshops off the public site for now",
    "u": "https://github.com/innergclaw/shopnasgfx/pull/8",
    "d": "11/27/2026, 7:11 AM ET"
-  },
-  {
-   "repo": "shopnasgfx",
-   "n": 7,
-   "t": "Interim logo prices through year end: $100 / $200 / $300",
-   "u": "https://github.com/innergclaw/shopnasgfx/pull/7",
-   "d": "11/27/2026, 6:57 AM ET"
   }
  ],
  "bots": [
