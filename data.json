@@ -1,6 +1,13 @@
 {
- "refreshed": "12/03/2026, 6:59 AM ET",
+ "refreshed": "12/04/2026, 2:35 AM ET",
  "open": [
+  {
+   "repo": "nasirr-mayo-brand",
+   "n": 32,
+   "t": "Show all 56 watchlist assets on /watchlist/ (stocks and ETFs)",
+   "u": "https://github.com/innergclaw/nasirr-mayo-brand/pull/32",
+   "d": "12/03/2026, 4:30 PM ET"
+  },
   {
    "repo": "nasirr-mayo-brand",
    "n": 31,
@@ -52,6 +59,13 @@
   }
  ],
  "merged": [
+  {
+   "repo": "innerg-watchlist",
+   "n": 15,
+   "t": "Swap public watchlist to the Robinhood Trading Desk 56",
+   "u": "https://github.com/innergclaw/innerg-watchlist/pull/15",
+   "d": "12/03/2026, 4:24 PM ET"
+  },
   {
    "repo": "innerg-pulse",
    "n": 14,
@@ -114,13 +128,6 @@
    "t": "Set Logo $100 and Kit $250 paid in full, Launch $500 at 50%",
    "u": "https://github.com/innergclaw/shopnasgfx/pull/9",
    "d": "11/27/2026, 7:21 AM ET"
-  },
-  {
-   "repo": "shopnasgfx",
-   "n": 8,
-   "t": "Take SI brand workshops off the public site for now",
-   "u": "https://github.com/innergclaw/shopnasgfx/pull/8",
-   "d": "11/27/2026, 7:11 AM ET"
   }
  ],
  "bots": [
