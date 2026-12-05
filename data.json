@@ -1,6 +1,76 @@
 {
- "refreshed": "12/04/2026, 11:41 PM ET",
+ "refreshed": "12/05/2026, 8:55 AM ET",
  "open": [
+  {
+   "repo": "innerg-intel-study",
+   "n": 3,
+   "t": "Point Sign up for emails at Pulse when the page has no footer",
+   "u": "https://github.com/innergclaw/innerg-intel-study/pull/3",
+   "d": "12/05/2026, 8:08 AM ET"
+  },
+  {
+   "repo": "nasirr-mayo-brand",
+   "n": 33,
+   "t": "Use the shared INNERG INTEL sidebar, drawer and footer on Home Base",
+   "u": "https://github.com/innergclaw/nasirr-mayo-brand/pull/33",
+   "d": "12/05/2026, 7:58 AM ET"
+  },
+  {
+   "repo": "innerg-learn",
+   "n": 1,
+   "t": "Add the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-learn/pull/1",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
+  {
+   "repo": "innerg-ecosystem",
+   "n": 1,
+   "t": "Add the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-ecosystem/pull/1",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
+  {
+   "repo": "innerg-ai-classes",
+   "n": 3,
+   "t": "Use the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-ai-classes/pull/3",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
+  {
+   "repo": "innerg-but-si-can",
+   "n": 3,
+   "t": "Use the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-but-si-can/pull/3",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
+  {
+   "repo": "innerg-ai-program-signup",
+   "n": 3,
+   "t": "Use the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-ai-program-signup/pull/3",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
+  {
+   "repo": "innerg-team",
+   "n": 2,
+   "t": "Use the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-team/pull/2",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
+  {
+   "repo": "innerg-watchlist",
+   "n": 16,
+   "t": "Use the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-watchlist/pull/16",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
+  {
+   "repo": "innergreads",
+   "n": 9,
+   "t": "Use the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innergreads/pull/9",
+   "d": "12/05/2026, 7:04 AM ET"
+  },
   {
    "repo": "nasirr-mayo-brand",
    "n": 32,
@@ -60,6 +130,41 @@
  ],
  "merged": [
   {
+   "repo": "innerg-pulse",
+   "n": 15,
+   "t": "Use the shared INNERG INTEL sidebar and footer",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/15",
+   "d": "12/05/2026, 7:50 AM ET"
+  },
+  {
+   "repo": "innerg-research",
+   "n": 2,
+   "t": "Use the shared INNERG INTEL link set",
+   "u": "https://github.com/innergclaw/innerg-research/pull/2",
+   "d": "12/05/2026, 7:49 AM ET"
+  },
+  {
+   "repo": "innerg-intel-study",
+   "n": 2,
+   "t": "Shared INNERG INTEL nav: one canonical link set for every site",
+   "u": "https://github.com/innergclaw/innerg-intel-study/pull/2",
+   "d": "12/05/2026, 7:48 AM ET"
+  },
+  {
+   "repo": "innerg-research",
+   "n": 1,
+   "t": "Sidebar navigation and footer sign-up for research.innergintel.study",
+   "u": "https://github.com/innergclaw/innerg-research/pull/1",
+   "d": "12/05/2026, 4:27 AM ET"
+  },
+  {
+   "repo": "innerg-intel-study",
+   "n": 1,
+   "t": "Sidebar navigation, footer sign-up, Style A refresh for innergintel.study",
+   "u": "https://github.com/innergclaw/innerg-intel-study/pull/1",
+   "d": "12/05/2026, 3:20 AM ET"
+  },
+  {
    "repo": "innerg-watchlist",
    "n": 15,
    "t": "Swap public watchlist to the Robinhood Trading Desk 56",
@@ -93,41 +198,6 @@
    "t": "Raise the public copy to a senior independent design voice",
    "u": "https://github.com/innergclaw/shopnasgfx/pull/12",
    "d": "11/27/2026, 11:12 AM ET"
-  },
-  {
-   "repo": "shopnasgfx",
-   "n": 14,
-   "t": "Add See example PDFs for the Logo Starter, Brand Starter Kit, and Launch Package",
-   "u": "https://github.com/innergclaw/shopnasgfx/pull/14",
-   "d": "11/27/2026, 11:10 AM ET"
-  },
-  {
-   "repo": "shopnasgfx",
-   "n": 13,
-   "t": "Set Logo Starter to $125, Brand Starter Kit to $300, and Launch Package to $750",
-   "u": "https://github.com/innergclaw/shopnasgfx/pull/13",
-   "d": "11/27/2026, 9:59 AM ET"
-  },
-  {
-   "repo": "shopnasgfx",
-   "n": 11,
-   "t": "Fix the Start a brand project button and intake form so they fit",
-   "u": "https://github.com/innergclaw/shopnasgfx/pull/11",
-   "d": "11/27/2026, 8:27 AM ET"
-  },
-  {
-   "repo": "shopnasgfx",
-   "n": 10,
-   "t": "Fix the mobile How I work headline, add dropdowns, and text the calculator estimate",
-   "u": "https://github.com/innergclaw/shopnasgfx/pull/10",
-   "d": "11/27/2026, 7:34 AM ET"
-  },
-  {
-   "repo": "shopnasgfx",
-   "n": 9,
-   "t": "Set Logo $100 and Kit $250 paid in full, Launch $500 at 50%",
-   "u": "https://github.com/innergclaw/shopnasgfx/pull/9",
-   "d": "11/27/2026, 7:21 AM ET"
   }
  ],
  "bots": [
