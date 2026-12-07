@@ -1,6 +1,13 @@
 {
- "refreshed": "12/07/2026, 4:52 AM ET",
+ "refreshed": "12/07/2026, 6:27 PM ET",
  "open": [
+  {
+   "repo": "innerg-pulse",
+   "n": 18,
+   "t": "Labor brief 7 Dec 2026: cuts refreshed, hiring counts NOT refreshed (do not merge)",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/18",
+   "d": "12/07/2026, 7:27 AM ET"
+  },
   {
    "repo": "innerg-intel-study",
    "n": 6,
@@ -123,6 +130,27 @@
  ],
  "merged": [
   {
+   "repo": "innerg-pulse",
+   "n": 20,
+   "t": "Rebuild Pulse homepage top to the Tune In poster layout",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/20",
+   "d": "12/07/2026, 2:32 PM ET"
+  },
+  {
+   "repo": "innerg-pulse",
+   "n": 19,
+   "t": "Remove the homepage Get the updates signup card",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/19",
+   "d": "12/07/2026, 12:47 PM ET"
+  },
+  {
+   "repo": "innerg-pulse",
+   "n": 17,
+   "t": "Add Frequency Seal 001 interactive page at /seal-001/",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/17",
+   "d": "12/07/2026, 5:11 AM ET"
+  },
+  {
    "repo": "innerg-research",
    "n": 3,
    "t": "Use the standard Stay informed footer on INNERG RESEARCH",
@@ -170,27 +198,6 @@
    "t": "Use the shared INNERG INTEL sidebar and footer",
    "u": "https://github.com/innergclaw/innerg-pulse/pull/15",
    "d": "12/05/2026, 7:50 AM ET"
-  },
-  {
-   "repo": "innerg-research",
-   "n": 2,
-   "t": "Use the shared INNERG INTEL link set",
-   "u": "https://github.com/innergclaw/innerg-research/pull/2",
-   "d": "12/05/2026, 7:49 AM ET"
-  },
-  {
-   "repo": "innerg-intel-study",
-   "n": 2,
-   "t": "Shared INNERG INTEL nav: one canonical link set for every site",
-   "u": "https://github.com/innergclaw/innerg-intel-study/pull/2",
-   "d": "12/05/2026, 7:48 AM ET"
-  },
-  {
-   "repo": "innerg-research",
-   "n": 1,
-   "t": "Sidebar navigation and footer sign-up for research.innergintel.study",
-   "u": "https://github.com/innergclaw/innerg-research/pull/1",
-   "d": "12/05/2026, 4:27 AM ET"
   }
  ],
  "bots": [
