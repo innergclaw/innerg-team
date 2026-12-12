@@ -1,6 +1,13 @@
 {
- "refreshed": "12/11/2026, 12:04 PM ET",
+ "refreshed": "12/12/2026, 3:46 AM ET",
  "open": [
+  {
+   "repo": "innerg-watchlist",
+   "n": 17,
+   "t": "Rebuild closing report on every snapshot run so delayed crons catch up",
+   "u": "https://github.com/innergclaw/innerg-watchlist/pull/17",
+   "d": "12/11/2026, 10:32 PM ET"
+  },
   {
    "repo": "innerg-pulse",
    "n": 18,
