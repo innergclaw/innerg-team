@@ -1,12 +1,12 @@
 {
- "refreshed": "12/16/2026, 2:33 AM ET",
+ "refreshed": "12/16/2026, 1:19 PM ET",
  "open": [
   {
    "repo": "innerg-pulse",
-   "n": 22,
-   "t": "PULSE Issue 01 look: new home, Issue 01, Origins, Issues, Labor restyle (preview, do not merge)",
-   "u": "https://github.com/innergclaw/innerg-pulse/pull/22",
-   "d": "12/15/2026, 11:42 PM ET"
+   "n": 27,
+   "t": "Tests only: fix welcome_test.ts comparison for magazine:false",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/27",
+   "d": "12/16/2026, 9:54 AM ET"
   },
   {
    "repo": "innerg-watchlist",
@@ -53,6 +53,41 @@
  ],
  "merged": [
   {
+   "repo": "innerg-pulse",
+   "n": 26,
+   "t": "THE MAGAZINE as a real list (staged, do not merge)",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/26",
+   "d": "12/16/2026, 9:51 AM ET"
+  },
+  {
+   "repo": "innerg-pulse",
+   "n": 25,
+   "t": "Welcome email with private Issue 01 link (staging, do not merge)",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/25",
+   "d": "12/16/2026, 9:02 AM ET"
+  },
+  {
+   "repo": "innerg-pulse",
+   "n": 24,
+   "t": "Issue 01 for subscribers: preview + lock wall (do not merge)",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/24",
+   "d": "12/16/2026, 9:01 AM ET"
+  },
+  {
+   "repo": "innerg-pulse",
+   "n": 23,
+   "t": "Home: 8-section landing format (preview, do not merge)",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/23",
+   "d": "12/16/2026, 4:03 AM ET"
+  },
+  {
+   "repo": "innerg-pulse",
+   "n": 22,
+   "t": "PULSE Issue 01 look: new home, Issue 01, Origins, Issues, Labor restyle (preview, do not merge)",
+   "u": "https://github.com/innergclaw/innerg-pulse/pull/22",
+   "d": "12/16/2026, 3:34 AM ET"
+  },
+  {
    "repo": "innergreads",
    "n": 9,
    "t": "Use the shared INNERG INTEL sidebar and footer",
@@ -86,41 +121,6 @@
    "t": "Use the shared INNERG INTEL sidebar and footer",
    "u": "https://github.com/innergclaw/innerg-ai-program-signup/pull/3",
    "d": "12/09/2026, 9:21 PM ET"
-  },
-  {
-   "repo": "innerg-ai-classes",
-   "n": 3,
-   "t": "Use the shared INNERG INTEL sidebar and footer",
-   "u": "https://github.com/innergclaw/innerg-ai-classes/pull/3",
-   "d": "12/09/2026, 9:21 PM ET"
-  },
-  {
-   "repo": "innerg-ecosystem",
-   "n": 1,
-   "t": "Add the shared INNERG INTEL sidebar and footer",
-   "u": "https://github.com/innergclaw/innerg-ecosystem/pull/1",
-   "d": "12/09/2026, 9:21 PM ET"
-  },
-  {
-   "repo": "innerg-learn",
-   "n": 1,
-   "t": "Add the shared INNERG INTEL sidebar and footer",
-   "u": "https://github.com/innergclaw/innerg-learn/pull/1",
-   "d": "12/09/2026, 9:21 PM ET"
-  },
-  {
-   "repo": "innerg-intel-study",
-   "n": 6,
-   "t": "Standard Stay informed footer in shared nav (v2.0.5)",
-   "u": "https://github.com/innergclaw/innerg-intel-study/pull/6",
-   "d": "12/09/2026, 9:19 PM ET"
-  },
-  {
-   "repo": "innerg-watchlist",
-   "n": 2,
-   "t": "docs: InnerG ID edge functions moved to a private repo",
-   "u": "https://github.com/innergclaw/innerg-watchlist/pull/2",
-   "d": "12/09/2026, 9:19 PM ET"
   }
  ],
  "bots": [
