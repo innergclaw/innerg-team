@@ -1,5 +1,5 @@
 {
- "refreshed": "12/16/2026, 7:19 PM ET",
+ "refreshed": "12/17/2026, 1:07 AM ET",
  "open": [
   {
    "repo": "innerg-pulse",
@@ -52,6 +52,13 @@
   }
  ],
  "merged": [
+  {
+   "repo": "shopnasgfx-portfolio",
+   "n": 2,
+   "t": "2027 signature cards + 21 more Instagram logos (86 cards total)",
+   "u": "https://github.com/innergclaw/shopnasgfx-portfolio/pull/2",
+   "d": "12/16/2026, 10:34 PM ET"
+  },
   {
    "repo": "innerg-pulse",
    "n": 26,
@@ -113,13 +120,6 @@
    "n": 3,
    "t": "Use the shared INNERG INTEL sidebar and footer",
    "u": "https://github.com/innergclaw/innerg-but-si-can/pull/3",
-   "d": "12/09/2026, 9:21 PM ET"
-  },
-  {
-   "repo": "innerg-ai-program-signup",
-   "n": 3,
-   "t": "Use the shared INNERG INTEL sidebar and footer",
-   "u": "https://github.com/innergclaw/innerg-ai-program-signup/pull/3",
    "d": "12/09/2026, 9:21 PM ET"
   }
  ],
