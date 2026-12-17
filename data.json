@@ -1,5 +1,5 @@
 {
- "refreshed": "12/17/2026, 1:07 AM ET",
+ "refreshed": "12/17/2026, 8:09 AM ET",
  "open": [
   {
    "repo": "innerg-pulse",
@@ -52,6 +52,13 @@
   }
  ],
  "merged": [
+  {
+   "repo": "nasirr-mayo-brand",
+   "n": 35,
+   "t": "Fix YouTube subscriber scrape for new subscriberCountText format",
+   "u": "https://github.com/innergclaw/nasirr-mayo-brand/pull/35",
+   "d": "12/17/2026, 3:07 AM ET"
+  },
   {
    "repo": "shopnasgfx-portfolio",
    "n": 2,
@@ -113,13 +120,6 @@
    "n": 2,
    "t": "Use the shared INNERG INTEL sidebar and footer",
    "u": "https://github.com/innergclaw/innerg-team/pull/2",
-   "d": "12/09/2026, 9:21 PM ET"
-  },
-  {
-   "repo": "innerg-but-si-can",
-   "n": 3,
-   "t": "Use the shared INNERG INTEL sidebar and footer",
-   "u": "https://github.com/innergclaw/innerg-but-si-can/pull/3",
    "d": "12/09/2026, 9:21 PM ET"
   }
  ],
