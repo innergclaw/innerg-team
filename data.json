@@ -1,6 +1,13 @@
 {
- "refreshed": "12/18/2026, 8:46 PM ET",
+ "refreshed": "12/19/2026, 2:11 AM ET",
  "open": [
+  {
+   "repo": "innerg-watchlist",
+   "n": 19,
+   "t": "Keep last good snapshot and closing report when quote fetches fail",
+   "u": "https://github.com/innergclaw/innerg-watchlist/pull/19",
+   "d": "12/18/2026, 8:58 PM ET"
+  },
   {
    "repo": "innerg-pulse",
    "n": 27,
