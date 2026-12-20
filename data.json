@@ -1,5 +1,5 @@
 {
- "refreshed": "12/20/2026, 3:19 AM ET",
+ "refreshed": "12/20/2026, 9:39 AM ET",
  "open": [
   {
    "repo": "innerg-watchlist",
@@ -59,6 +59,13 @@
   }
  ],
  "merged": [
+  {
+   "repo": "innerg-intel-study",
+   "n": 7,
+   "t": "Add brass key swipe-to-unlock entry gate",
+   "u": "https://github.com/innergclaw/innerg-intel-study/pull/7",
+   "d": "12/20/2026, 3:54 AM ET"
+  },
   {
    "repo": "nasirr-mayo-brand",
    "n": 35,
@@ -120,13 +127,6 @@
    "n": 16,
    "t": "Use the shared INNERG INTEL sidebar and footer",
    "u": "https://github.com/innergclaw/innerg-watchlist/pull/16",
-   "d": "12/09/2026, 9:21 PM ET"
-  },
-  {
-   "repo": "innerg-team",
-   "n": 2,
-   "t": "Use the shared INNERG INTEL sidebar and footer",
-   "u": "https://github.com/innergclaw/innerg-team/pull/2",
    "d": "12/09/2026, 9:21 PM ET"
   }
  ],
